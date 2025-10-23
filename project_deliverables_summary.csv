@@ -1,0 +1,11 @@
+Deliverable,File Name,Type,Description,Key Features
+Portal Analysis Report,Portal_Analysis.txt,Documentation,"Comprehensive analysis of 5 trade portals: data types, access methods, actionable insights","Data availability, extraction methods, actionable insights, limitations for each portal"
+Logical Data Models,trade_data_logical_models.txt,Data Model,"Star schema design with fact tables, dimensions, and bridge tables for trade data warehouse","fact_trade_transaction, dim_product, dim_country, dim_district, ODOP integration"
+Dashboard KPI Specifications,dashboard_kpi_specifications.txt,Dashboard Design,7 dashboard modules with 40+ KPIs for comprehensive trade analytics,"Executive overview, commodity analysis, country analysis, ODOP insights, sector intelligence"
+ETL Pipeline Architecture,etl_pipeline_architecture.txt,Architecture,"End-to-end ETL pipeline design with extraction, transformation, and loading strategies","Medallion architecture (Bronze/Silver/Gold), 5 source-specific pipelines, orchestration"
+TradeStat Scraper (Python),tradestat_scraper.py,Python Code,Web scraper for TradeStat portal using requests and BeautifulSoup,"Commodity-wise and country-wise data extraction, year iteration, error handling"
+NIRYAT Scraper (Python + Selenium),niryat_scraper.py,Python Code,Selenium-based scraper for NIRYAT portal with authentication handling,"Login automation, CAPTCHA handling, state-wise data extraction, report downloads"
+Data Transformer (Python),data_transformer.py,Python Code,"Data transformation module for cleaning, standardizing, and enriching multi-source data","Country/HS standardization, currency conversion, growth calculations, data integration"
+Streamlit Dashboard (Python),streamlit_app.py,Python Code,Interactive Streamlit dashboard with Plotly charts for trade visualization,"KPI cards, trend charts, commodity/country analysis, interactive filters, multi-page layout"
+Requirements.txt,requirements.txt,Configuration,Python package dependencies for the entire project,"requests, selenium, pandas, streamlit, plotly, beautifulsoup4, SQLAlchemy, etc."
+README Documentation,README.md,Documentation,"Complete project documentation with installation, usage, and architecture details","Architecture diagrams, installation guide, usage examples, project structure"
