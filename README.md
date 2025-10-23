@@ -76,7 +76,7 @@ This project extracts, transforms, and visualizes trade data from 5 major Indian
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/your-repo/india-trade-analytics.git
+git clone https://github.com/harshrajsinha/india-trade-analytics.git
 cd india-trade-analytics
 ```
 
@@ -277,8 +277,8 @@ MIT License - See LICENSE file for details
 ## Contact
 
 For questions or support, please contact:
-- Email: your.email@example.com
-- GitHub Issues: https://github.com/your-repo/india-trade-analytics/issues
+- Email: harsh@datahubhouse.in
+- GitHub Issues: https://github.com/harshrajsinha/india-trade-analytics/issues
 
 ## Disclaimer
 
